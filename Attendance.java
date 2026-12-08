@@ -25,6 +25,7 @@ public class Attendance {
         displayAttendance(semester1);
     }
 
+    //  improved by Sooraj
     public void showSemester2Attendance() {
         System.out.println("\n===== SEMESTER 2 ATTENDANCE =====");
         displayAttendance(semester2);
